@@ -1,0 +1,49 @@
+site_name: Marriage Promises & My Inheritance in Christ
+site_description: A personal ReadTheDocs-style Christian study notebook for God's promises in marriage, identity in Christ, sermons, life lessons, and reflections.
+site_author: A P
+repo_name: christian-promises-docs
+
+theme:
+  name: readthedocs
+  highlightjs: true
+  hljs_languages:
+    - yaml
+    - markdown
+
+nav:
+  - Home: index.md
+  - Marriage Promises:
+      - Overview: marriage-promises/index.md
+      - Old Testament Foundations: marriage-promises/old-testament.md
+      - New Testament Foundations: marriage-promises/new-testament.md
+      - Themes and Principles: marriage-promises/themes-and-principles.md
+      - Prayer and Declarations: marriage-promises/prayer-and-declarations.md
+      - Sermon Notes Template: marriage-promises/sermon-notes-template.md
+      - Life Lessons Template: marriage-promises/life-lessons-template.md
+  - My Inheritance in Christ:
+      - Overview: my-inheritance-in-christ/index.md
+      - Identity as God's Child and Heir: my-inheritance-in-christ/identity-child-heir.md
+      - Spiritual Blessings in Christ: my-inheritance-in-christ/spiritual-blessings.md
+      - Victory and Freedom: my-inheritance-in-christ/victory-and-freedom.md
+      - Eternal Life and Future Glory: my-inheritance-in-christ/eternal-life-future-glory.md
+      - Righteousness and Access to God: my-inheritance-in-christ/righteousness-access.md
+      - Old Testament Promises Fulfilled: my-inheritance-in-christ/old-testament-promises-fulfilled.md
+      - Prayer and Declarations: my-inheritance-in-christ/prayer-and-declarations.md
+      - Sermon Notes Template: my-inheritance-in-christ/sermon-notes-template.md
+      - Life Lessons Template: my-inheritance-in-christ/life-lessons-template.md
+  - Sermons:
+      - Sermon Library: sermons/index.md
+      - Sermon Notes Template: sermons/sermon-notes-template.md
+  - Life Lessons:
+      - Life Lessons Library: life-lessons/index.md
+      - Life Lesson Template: life-lessons/life-lesson-template.md
+  - Reflections:
+      - Reflection Journal: reflections/index.md
+      - Reflection Template: reflections/reflection-template.md
+  - How to Update This Site: how-to-update.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
